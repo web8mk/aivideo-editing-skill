@@ -34,20 +34,6 @@ I have a motion graphics skill folder. Please help me create a professional vide
 | data-story | Data, charts | 21.0s |
 | pop-info | Fun, casual | 12.0s |
 
-## 🎵 SFX Quick Reference
-
-| Sound | Use Case |
-|-------|----------|
-| slam | Word landing |
-| pop | Card appears |
-| whoosh | Scene transition |
-| boom | Big moment |
-| marker | Highlight |
-| tick | Counter |
-| click | UI button |
-| riser | Build tension |
-| strike | Wrong idea |
-
 ## 🚀 Render Command
 
 ```bash
