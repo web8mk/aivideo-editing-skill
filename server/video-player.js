@@ -1,6 +1,6 @@
 // AI Video Editor - Client-Side Video Player with Audio
 // Handles video rendering with full SFX integration
-
+//nnjdnanfna
 class VideoPlayer {
     constructor() {
         this.D = 20; // Duration in seconds
